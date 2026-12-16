@@ -1,6 +1,6 @@
     `timescale 1ns/1ps
     
-    module tb_mem_ctrl;
+    module dual_port_ram_tb;
     
         reg         clk = 0;
         reg         rst = 0;
@@ -19,7 +19,7 @@
         always #5 clk = ~clk;
     
         // DUT
-        mem_ctrl #(
+        dual_port_ram #(
             .MEM_DEPTH(256),
             .MEM_WIDTH(32)
         ) dut (
