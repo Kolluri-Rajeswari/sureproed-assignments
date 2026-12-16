@@ -1,4 +1,3 @@
-
 module birthday_sipo_sep27 (
     input clk,
     input rst,
