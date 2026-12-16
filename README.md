@@ -1,8 +1,12 @@
 # Assignments
 
-## Assignment-3: RAM READ WRITE (Dual Port RAM)
+## Current Submission: Assignment-3 (RAM READ WRITE)
 
-- **Main Module:** Dual Port RAM design module (read and write operations)
-- **Testbench:** Dual Port RAM testbench for verifying read and write operations
+- **Topic:** Dual Port RAM (Read and Write operations)
+- **Files Included:** Dual Port RAM main module and related Testbench (`TB`)
 - **Folder:** `Assignments/Assignment-3`
-- **Status:** Completed
+- **Status:** Submitted / Completed
+
+## Other Assignments
+
+- **Assignment-2:** Available in repository (not submitted in this entry)
