@@ -1,4 +1,4 @@
-module pulse_generator #(
+module pulse_of_programmable_duration #(
     parameter PULSE_DURATION = 3,  // Clock cycles output stays HIGH
     parameter PULSE_PERIOD   = 8   // Total clock cycles per period (HIGH + LOW)
 )(
