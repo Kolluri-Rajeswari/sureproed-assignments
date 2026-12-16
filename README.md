@@ -4,8 +4,8 @@ This repository contains Verilog RTL design modules and verification testbenches
 
 ## Assignment Overview
 
-### Assignment-4: My Birthday Detection (Mealy FSM & SIPO)
-- **Focus:** Detecting my birthday sequence in Verilog using a standalone Mealy Finite State Machine (FSM) and Serial-In Parallel-Out (SIPO) shift register implementation.
+### Assignment-4: My Birthdate Detection (Mealy FSM & SIPO)
+- **Focus:** Detecting my birthdate sequence in Verilog using a standalone Mealy Finite State Machine (FSM) and Serial-In Parallel-Out (SIPO) shift register implementation.
 - **Deliverables:** Separate RTL design modules and verification testbenches for the Mealy FSM and SIPO approaches.
 - **Status:** Submitted / Completed.
 
