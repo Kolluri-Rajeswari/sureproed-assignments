@@ -1,4 +1,4 @@
-module mem_ctrl #(
+module dual_port_ram #(
     parameter MEM_DEPTH = 256,
     parameter MEM_WIDTH = 32
 )(
