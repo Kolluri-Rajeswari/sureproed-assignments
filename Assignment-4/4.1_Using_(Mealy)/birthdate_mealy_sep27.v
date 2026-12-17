@@ -1,6 +1,6 @@
 `timescale 1ns / 1ps
 
-module birthday_mealy_sep27 (
+module birthdate_mealy_sep27 (
     input       clk,
     input       rst,
     input       in,
