@@ -1,6 +1,6 @@
 `timescale 1ns/1ps
 
-module tb_birthday_mealy_sep27;
+module tb_birthdate_mealy_sep27;
 
     reg clk = 0;
     reg rst = 1;
