@@ -1,40 +1,35 @@
-`timescale 1ns / 1ps
+`timescale 1ns/1ps
 
-module tb_birthday_sipo_sep27;
+module tb_birthdate_sipo_sep27;
 
-    reg clk;
-    reg rst;
-    reg serial_in;
+    reg clk = 0;
+    reg rst = 1;
+    reg serial_in = 0;
     wire [8:0] parallel_out;
+    wire out;
 
-    birthday_sipo_sep27 dut (
+    birthdate_sipo_sep27 dut (
         .clk(clk),
         .rst(rst),
         .serial_in(serial_in),
-        .parallel_out(parallel_out)
+        .parallel_out(parallel_out),
+        .out(out)
     );
 
     always #5 clk = ~clk;
 
-    initial begin
-        clk = 0;
-        rst = 1;
-        serial_in = 0;
+    reg [31:0] data = 32'b11010100111011010110011101101010;
+    integer i;
 
+    initial begin
         #12 rst = 0;
 
-        @(negedge clk) serial_in = 1;
-        @(negedge clk) serial_in = 0;
-        @(negedge clk) serial_in = 0;
-        @(negedge clk) serial_in = 1;
-        @(negedge clk) serial_in = 1;
-        @(negedge clk) serial_in = 1;
-        @(negedge clk) serial_in = 0;
-        @(negedge clk) serial_in = 1;
-        @(negedge clk) serial_in = 1;
+        for (i = 31; i >= 0; i = i-1) begin
+            @(negedge clk);
+            serial_in = data[i];
+        end
 
-        #10;
-        $finish;
+        #20 $finish;
     end
 
 endmodule
