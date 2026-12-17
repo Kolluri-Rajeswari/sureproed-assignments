@@ -7,7 +7,7 @@ module tb_birthdate_mealy_sep27;
     reg in  = 0;
     wire out;
 
-     birthday_mealy_sep27 dut (
+     birthdate_mealy_sep27 dut (
         .clk(clk),
         .rst(rst),
         .in(in),
