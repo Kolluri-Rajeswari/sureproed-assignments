@@ -1,8 +1,10 @@
+`timescale 1ns / 1ps
+
 module birthday_mealy_sep27 (
-    input   clk,
-    input   rst,
-    input   in,
-    output  out
+    input       clk,
+    input       rst,
+    input       in,
+    output  reg out
 );
 
     localparam [3:0] S0 = 4'd0,
@@ -28,7 +30,7 @@ module birthday_mealy_sep27 (
             S4: next_state = in ? S5 : S2;
             S5: next_state = in ? S6 : S2;
             S6: next_state = in ? S1 : S7;
-            S7: next_state = in ? S8 : S0;
+            S7: next_state = in ? S8 : S3;
             S8: next_state = in ? S1 : S2;
             default: next_state = S0;
         endcase
@@ -43,6 +45,11 @@ module birthday_mealy_sep27 (
     end
 
     // 3. Derive the output
-    assign out = (state == S8 && in == 1'b1) ? 1'b1 : 1'b0;
+    always @(posedge clk or posedge rst) begin
+        if (rst)
+            out <= 1'b0;
+        else
+            out <= (state == S8 && in);
+    end
 
 endmodule
