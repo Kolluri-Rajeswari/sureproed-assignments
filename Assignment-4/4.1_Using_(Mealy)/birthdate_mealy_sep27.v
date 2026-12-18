@@ -1,5 +1,3 @@
-`timescale 1ns / 1ps
-
 module birthdate_mealy_sep27 (
     input       clk,
     input       rst,
