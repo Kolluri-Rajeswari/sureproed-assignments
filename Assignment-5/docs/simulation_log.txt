@@ -1,0 +1,4 @@
+[CASE1_100_100] wr=1998 rd=1994 good=1993 err_flag=0 full_cycles=0 empty_cycles=5 -> PASS
+[CASE2_100_75] wr=1554 rd=1493 good=1492 err_flag=0 full_cycles=222 empty_cycles=5 -> PASS
+[CASE3_75_100] wr=1498 rd=1494 good=1493 err_flag=0 full_cycles=0 empty_cycles=256 -> PASS
+$finish called at time : 60150 ns
